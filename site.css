@@ -370,3 +370,4 @@ main details[open] summary:after{content:"–"}
 .thread.asks li{font-weight:600;font-size:18px}
 .frow .panel :is(th,td){padding-left:9px;padding-right:9px}.frow .panel :is(th,td):first-child{padding-left:20px}.frow .panel :is(th,td):last-child{padding-right:18px}
 @media(max-width:1180px){.frow .panel :is(th,td):nth-child(3){display:none}}
+.offer{margin-top:16px;font-size:16.5px;color:#fff}
