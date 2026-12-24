@@ -3,166 +3,56 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Warehousing &amp; storage · logee.ai</title>
+<title>Warehousing &amp; 3PL Cost Tracking for Importers | logee</title>
 <link rel="icon" href="logo/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="logo/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="logo/apple-touch-icon-180.png">
-<meta name="description" content="logee tracks what's stored, how long it's been there, and the charges building up, so nothing gathers dust or fees.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
-<style>
-:root{--ink:#050038;--ink-soft:#54536e;--ink-faint:#8f8ea3;--yellow:#ffd02f;--yellow-deep:#f0bb00;--bg:#ffffff;--canvas:#f7f7f9;--line:#e9e9ee;--blue:#4262ff;--blue-deep:#2f4ad0;--blue-soft:#eef1ff;--green:#0ca678;--green-soft:#e6f6f0;--red:#e5484d;--red-soft:#fdecec;--amber:#e8930c;--amber-soft:#fdf3e1;--violet:#7b61ff;--violet-soft:#f0edff;--shadow:0 1px 2px rgba(5,0,56,.05),0 4px 14px rgba(5,0,56,.05);--shadow-lift:0 12px 40px rgba(5,0,56,.16);--shadow-card:0 1px 2px rgba(5,0,56,.04),0 10px 34px rgba(5,0,56,.08);--r-xl:20px;--r-lg:14px;--r-md:10px;--r-sm:8px;--maxw:1160px}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
-input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:6px}
-img,svg{display:block}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;border-radius:10px;padding:13px 22px;font-size:15px;transition:background .14s,border-color .14s,box-shadow .14s,transform .1s;white-space:nowrap}
-.btn:active{transform:scale(.98)}.btn svg{width:18px;height:18px}
-.btn-primary{background:linear-gradient(180deg,#4e69ff,#3d5af0);color:#fff}.btn-primary:hover{background:linear-gradient(180deg,#3d5af0,#2f4ad0);box-shadow:0 8px 22px rgba(66,98,255,.4)}
-.btn-ghost{border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}.btn-ghost:hover{border-color:var(--ink-faint);background:var(--canvas)}
-.btn-white{background:#fff;color:var(--ink)}.btn-white:hover{background:#f0f0f3}
-.btn-lg{padding:16px 30px;font-size:16.5px;border-radius:12px}.btn-block{width:100%}
-header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
-header.nav.scrolled{border-bottom-color:var(--line);box-shadow:0 1px 0 rgba(5,0,56,.02)}
-.nav-inner{display:flex;align-items:center;gap:14px;height:68px}
-.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:25px;letter-spacing:-.6px}
-.brand .mark{width:48px;height:26px;border-radius:13px;background:var(--yellow);display:block;flex-shrink:0}
-.brand .mark svg{width:48px;height:26px;display:block}
-.brand .wm{font-family:Manrope,Inter,sans-serif;font-weight:800;letter-spacing:-.03em}
-.brand .mark .eyes circle{transform-box:fill-box;transform-origin:center;animation:logeeBlink 5s ease-in-out infinite}
-@keyframes logeeBlink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.1)}}
-@media (prefers-reduced-motion:reduce){.brand .mark .eyes circle{animation:none}}
-.brand small{font-weight:600;color:#8494f2;font-size:14px;margin-left:1px}
-.nav-links{display:flex;align-items:center;gap:6px;margin-left:22px}
-.nav-links a{padding:8px 12px;border-radius:8px;font-size:14.5px;font-weight:600;color:var(--ink-soft)}
-.nav-links a:hover{color:var(--ink);background:var(--canvas)}
-.nav-right{margin-left:auto;display:flex;align-items:center;gap:10px}
-.nav-signin{font-weight:600;font-size:14.5px;color:var(--ink-soft);padding:9px 12px;border-radius:8px}
-.nav-signin:hover{color:var(--ink);background:var(--canvas)}
-.hamburger{display:none;width:42px;height:42px;border-radius:9px;border:1.5px solid var(--line);align-items:center;justify-content:center}
-.hamburger svg{width:20px;height:20px}
-.eyebrow{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
-h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-1.2px;font-weight:900}
-h2{font-size:clamp(26px,3.4vw,36px);letter-spacing:-.8px;line-height:1.12;font-weight:900}
-.sec{padding:64px 0}.sec.tint{background:var(--canvas)}
-.sec-head{text-align:center;max-width:760px;margin:0 auto 40px}.sec-head p{font-size:18px;color:var(--ink-soft);margin-top:14px}
-/* mode hero */
-.mode-hero{position:relative;color:#fff;overflow:hidden;background:#050038}
-.mode-hero .bg{position:absolute;inset:0;background-size:cover;background-position:center}
-.mode-hero .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,0,56,.68),rgba(5,0,56,.88))}
-.mode-hero .inner{position:relative;z-index:1;padding:88px 0 78px;text-align:center}
-.mode-hero .eyebrow{color:var(--yellow)}
-.mode-hero .lead{color:#d7d7e6;font-size:19px;margin:20px auto 0;max-width:60ch}
-.mode-hero .mh-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
-/* feature cards */
-.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.vcard{background:var(--bg);border:1px solid var(--line);border-radius:var(--r-lg);padding:26px 24px;box-shadow:var(--shadow)}
-.vcard .vi{width:46px;height:46px;border-radius:12px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;margin-bottom:16px}
-.vcard .vi svg{width:23px;height:23px}
-.vcard h3{font-size:18px;font-weight:800;letter-spacing:-.3px;margin-bottom:8px}
-.vcard p{font-size:15px;color:var(--ink-soft);line-height:1.55}
-.prose{max-width:800px;margin:0 auto}
-.prose p{font-size:17px;color:var(--ink-soft);line-height:1.75;margin-bottom:18px}
-.prose p:last-child{margin-bottom:0}.prose strong{color:var(--ink)}
-.prose a{color:var(--blue);font-weight:600;text-decoration:underline;text-decoration-color:var(--blue-soft);text-underline-offset:2px}
-.prose a:hover{color:var(--blue-deep)}
-.steps{max-width:820px;margin:0 auto;display:flex;flex-direction:column}
-.step{display:flex;gap:18px;padding:20px 0;border-top:1px solid var(--line)}
-.step:first-child{border-top:none}
-.step .sn{width:38px;height:38px;border-radius:10px;background:var(--ink);color:#fff;font-weight:800;font-size:16px;display:grid;place-items:center;flex-shrink:0}
-.step .sb h3{font-size:17.5px;font-weight:800;margin-bottom:5px;letter-spacing:-.2px}
-.step .sb p{font-size:15.5px;color:var(--ink-soft);line-height:1.6}
-.faq-list{max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
-.faq{background:var(--bg);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
-.faq[open]{border-color:#d7d7e0;box-shadow:var(--shadow)}
-.faq summary{list-style:none;cursor:pointer;padding:18px 20px;font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary .chev{width:20px;height:20px;flex-shrink:0;color:var(--ink-faint);transition:transform .2s}
-.faq[open] summary .chev{transform:rotate(180deg);color:var(--blue)}
-.faq .ans{padding:0 20px 20px;font-size:14.5px;color:var(--ink-soft);line-height:1.65}
-/* checklist */
-.checks{max-width:860px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:14px 30px}
-.ck{display:flex;gap:11px;align-items:flex-start;font-size:16px;color:var(--ink-soft);line-height:1.5}
-.ck svg{width:21px;height:21px;color:var(--green);flex-shrink:0;margin-top:2px}
-/* modes cross-links */
-.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.modet{position:relative;height:132px;border-radius:var(--r-md);overflow:hidden;display:block;background:linear-gradient(135deg,#0b0759,#2f4ad0)}
-.modet img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.modet:hover img{transform:scale(1.06)}
-.modet span{position:absolute;left:0;right:0;bottom:0;padding:24px 14px 12px;color:#fff;font-weight:800;font-size:14px;background:linear-gradient(transparent,rgba(5,0,56,.82))}
-.modet.cur{outline:2.5px solid var(--yellow);outline-offset:-2px}
-/* cta band */
-.ctaband{background:linear-gradient(135deg,#0b0759,#050038);color:#fff;border-radius:var(--r-xl);padding:48px 40px;text-align:center}
-.ctaband h2{font-size:clamp(24px,3vw,34px)}.ctaband p{font-size:17px;color:#cfcee0;margin:14px auto 26px;max-width:48ch}
-/* footer */
-footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:6px}
-.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:30px;margin-bottom:36px}
-.foot-brand p{font-size:14px;color:var(--ink-soft);margin-top:14px;max-width:34ch}
-.foot-col h5{font-size:13px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--ink-faint);margin-bottom:14px}
-.foot-col a{display:block;font-size:14.5px;color:var(--ink-soft);padding:5px 0}.foot-col a:hover{color:var(--ink)}
-.foot-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:24px;flex-wrap:wrap}
-.foot-bottom small{color:var(--ink-faint);font-size:13px}
-.foot-bottom .fb-links{display:flex;gap:18px}.foot-bottom .fb-links a{font-size:13px;color:var(--ink-faint)}.foot-bottom .fb-links a:hover{color:var(--ink)}
-.toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;font-weight:600;font-size:14px;padding:12px 20px;border-radius:10px;box-shadow:var(--shadow-lift);z-index:200;opacity:0;transition:opacity .2s,transform .2s;pointer-events:none}
-.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-@media(max-width:900px){.cards3{grid-template-columns:1fr}.checks{grid-template-columns:1fr}.modes{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr;gap:26px}}
-@media(max-width:720px){.nav-links,.nav-signin{display:none}.hamburger{display:flex}.nav-links.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px 16px;margin:0;box-shadow:var(--shadow)}.nav-links.open a{padding:12px 10px}.sec{padding:48px 0}.mode-hero .inner{padding:60px 0 56px}.ctaband{padding:38px 24px}}
-@media(max-width:460px){.foot-grid{grid-template-columns:1fr}}
-</style>
+<meta name="description" content="Track what’s in storage, how long it’s been there and what it costs. See what each charge on a 3PL invoice covers.">
 <link rel="canonical" href="https://logee.ai/warehousing.html">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#ffd02f">
 <meta property="og:site_name" content="logee.ai">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://logee.ai/warehousing.html">
-<meta property="og:title" content="Warehousing &amp; storage · logee.ai">
-<meta property="og:description" content="logee tracks what's stored, how long it's been there, and the charges building up, so nothing gathers dust or fees.">
+<meta property="og:title" content="Warehousing &amp; 3PL Cost Tracking for Importers | logee">
+<meta property="og:description" content="Track what’s in storage, how long it’s been there and what it costs. See what each charge on a 3PL invoice covers.">
 <meta property="og:image" content="https://logee.ai/img/ship.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Warehousing &amp; storage · logee.ai">
-<meta name="twitter:description" content="logee tracks what's stored, how long it's been there, and the charges building up, so nothing gathers dust or fees.">
+<meta name="twitter:title" content="Warehousing &amp; 3PL Cost Tracking for Importers | logee">
+<meta name="twitter:description" content="Track what’s in storage, how long it’s been there and what it costs. See what each charge on a 3PL invoice covers.">
 <meta name="twitter:image" content="https://logee.ai/img/ship.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"logee.ai","url":"https://logee.ai/","logo":"https://logee.ai/logo/app-icon-512.png","description":"AI transport management system (TMS) for SMB importers and exporters.","email":"admin@logee.ai"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an AI TMS for warehousing?","acceptedAnswer":{"@type":"Answer","text":"An AI transport management system (TMS) is software that organises and manages your shipments, including time spent in storage, and uses AI to watch deadlines and costs. logee tracks what's in storage, for how long, and what it's costing, across every warehouse or 3PL you use."}},{"@type":"Question","name":"Does logee replace my 3PL or warehouse?","acceptedAnswer":{"@type":"Answer","text":"No. logee tracks the shipment, the receipt and the storage costs; your 3PL or warehouse still holds and moves the physical goods. logee complements that operation rather than replacing it."}},{"@type":"Question","name":"How does logee track free time and long-term storage charges?","acceptedAnswer":{"@type":"Answer","text":"logee reads the storage agreement and warehouse receipt, counts free time from the date of receipt, and flags the shipment as it approaches a long-term storage threshold, before the charge appears on an invoice."}},{"@type":"Question","name":"Can logee handle multiple warehouses or 3PLs?","acceptedAnswer":{"@type":"Answer","text":"Yes. logee tracks storage across every warehouse and 3PL you use, in one place, rather than requiring a separate check-in for each."}},{"@type":"Question","name":"Does logee track inventory itself, or just the shipment and storage record?","acceptedAnswer":{"@type":"Answer","text":"logee tracks the shipment, the storage arrangement and its costs, it is a TMS, not a full warehouse management system, so it doesn't do SKU-level pick, pack or cycle-count operations inside the warehouse."}},{"@type":"Question","name":"How is this different from my 3PL's own portal?","acceptedAnswer":{"@type":"Answer","text":"A 3PL portal shows you their storage records in their format, updated on their schedule. logee ties storage to your own shipment record and costs, across every 3PL you use, and alerts you before a threshold is crossed."}}]}</script>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@800&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an AI TMS for warehousing?","acceptedAnswer":{"@type":"Answer","text":"An AI transport management system (TMS) is software that organises and manages your shipments, including time spent in storage, and uses AI to watch deadlines and costs. logee tracks what's in storage, for how long, and what it's costing, across every warehouse or 3PL you use."}},{"@type":"Question","name":"Does logee replace my 3PL or warehouse?","acceptedAnswer":{"@type":"Answer","text":"No. logee tracks the shipment, the receipt and the storage costs; your 3PL or warehouse still holds and moves the physical goods. logee complements that operation rather than replacing it."}},{"@type":"Question","name":"How does logee track free time and long-term storage charges?","acceptedAnswer":{"@type":"Answer","text":"logee reads the storage agreement and warehouse receipt, counts free time from the date of receipt, and flags the shipment as it approaches a long-term storage threshold, before the charge appears on an invoice."}},{"@type":"Question","name":"Can logee handle multiple warehouses or 3PLs?","acceptedAnswer":{"@type":"Answer","text":"Yes. logee tracks storage across every warehouse and 3PL you use, in one place, rather than requiring a separate check-in for each."}},{"@type":"Question","name":"Does logee track inventory itself, or just the shipment and storage record?","acceptedAnswer":{"@type":"Answer","text":"Both. logee shows stock on hand and stock inbound for each SKU at each location, and flags low stock. It also tracks the storage arrangement and its costs. It isn’t a full warehouse management system, so it doesn’t run picking, packing or bin locations inside the warehouse."}},{"@type":"Question","name":"How is this different from my 3PL's own portal?","acceptedAnswer":{"@type":"Answer","text":"A 3PL portal shows you their storage records in their format, updated on their schedule. logee ties storage to your own shipment record and costs, across every 3PL you use, and alerts you before a threshold is crossed."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&family=Manrope:wght@800&display=swap">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "logee", "item": "https://logee.ai/"}, {"@type": "ListItem", "position": 2, "name": "Warehousing and storage you can actually see", "item": "https://logee.ai/warehousing.html"}]}</script>
 </head>
 <body>
-
-<header class="nav" id="nav">
-  <div class="wrap nav-inner">
-    <a href="index.html" class="brand" aria-label="logee.ai home">
-      <span class="mark"><svg class="eyes" viewBox="0 0 48 26" fill="none" aria-hidden="true"><circle cx="30" cy="13" r="3.4" fill="#050038"/><circle cx="38.2" cy="13" r="3.4" fill="#050038"/></svg></span>
-      <span class="wm">logee</span>
-    </a>
-    <nav class="nav-links">
-      <a href="how-it-works.html">How it works</a>
-      <a href="capabilities.html">Capabilities</a>
-      <a href="what-it-watches.html">What it watches</a>
-      <a href="pricing.html">Pricing</a>
-    </nav>
-    <div class="nav-right">
-      <a href="https://app.logee.ai/" class="nav-signin">Sign in</a>
-      <a href="https://app.logee.ai/" class="btn btn-primary">Start free</a>
-      <button class="hamburger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="logee home"><svg viewBox="0 0 48 26" aria-hidden="true"><circle cx="30" cy="13" r="3.4" fill="#050038"/><circle cx="38.2" cy="13" r="3.4" fill="#050038"/></svg>logee</a>
+    <nav class="links" aria-label="Main"><a href="how-it-works.html">How it works</a><a href="stock.html">Stock</a><a href="forwarders.html">For forwarders</a><a href="track-trace.html">Track &amp; trace</a><a href="guides.html">Guides</a><a href="pricing.html">Pricing</a></nav>
+    <div class="acts">
+      <a href="https://app.logee.ai/">Sign in</a>
+      <a class="btn btn-y" href="demo.html">Book a demo</a>
+      <details class="menu"><summary>Menu</summary><nav aria-label="Mobile"><a href="how-it-works.html">How it works</a><a href="stock.html">Stock</a><a href="forwarders.html">For forwarders</a><a href="track-trace.html">Track &amp; trace</a><a href="guides.html">Guides</a><a href="pricing.html">Pricing</a><a href="https://app.logee.ai/">Sign in</a></nav></details>
     </div>
   </div>
 </header>
-
-<main>
+<main id="main">
   <section class="mode-hero">
-    <div class="bg" style="background-image:url('img/warehouse.jpg')"></div>
+    <div class="bg" style="background-image:url('img/home-racks.jpg')"></div>
     <div class="ov"></div>
     <div class="inner wrap">
-      <span class="eyebrow">Warehousing &amp; storage</span>
-      <h1>Warehousing and storage<br>you can actually see</h1>
+      <h1>Warehousing and storage you can actually see</h1>
       <p class="lead">Goods sitting in a warehouse still cost money. logee tracks what's stored, how long it's been there, and the charges building up, so nothing gathers dust or fees.</p>
       <div class="mh-cta">
-        <a href="https://app.logee.ai/" class="btn btn-primary btn-lg">Start free</a>
+        <a href="demo.html" class="btn btn-primary btn-lg">Book a demo</a>
         <a href="how-it-works.html" class="btn btn-white btn-lg">See how it works</a>
       </div>
     </div>
@@ -170,11 +60,11 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:6px}
 
   <section class="sec">
     <div class="wrap">
-      <div class="sec-head"><h2>The AI transport management system built for warehousing</h2></div>
+      <div class="sec-head"><h2>Freight management software for warehousing</h2></div>
       <div class="prose">
         <p>Warehousing is where inventory becomes invisible. Once a shipment clears the port or the dock, it moves into a space most SMB importers and exporters don't have a system for, what's actually on the shelf, what storage charges are accruing, and what needs to move before a free-storage window runs out. A pallet can sit for weeks longer than planned before anyone notices the bill.</p>
         <p>logee is an AI-powered <a href="capabilities.html">transport management system (TMS)</a> that extends the same tracking and cost discipline it applies in transit into the warehouse. It reads the warehouse receipts and storage invoices you already get, keeps a live record of what's in storage and for how long, and watches the free-time and long-term storage thresholds that turn into charges if nobody's counting.</p>
-        <p>Because logee understands what a warehousing arrangement actually involves, inbound receipt against the original shipment, free time before storage charges start, and the accessorial charges (handling, pick-and-pack, long-term storage) that show up on the invoice, it flags a storage bill before it's a surprise and ties every charge back to the shipment it belongs to. logee tracks the shipment and storage record; it complements a WMS or 3PL rather than replacing full inventory management. See the full list of <a href="what-it-watches.html">what it watches</a> on every shipment.</p>
+        <p>Because logee understands what a warehousing arrangement actually involves, inbound receipt against the original shipment, free time before storage charges start, and the accessorial charges (handling, pick-and-pack, long-term storage) that show up on the invoice, it flags a storage bill before it's a surprise and ties every charge back to the shipment it belongs to. logee tracks the shipment, the storage record and your <a href="stock.html">stock at each location</a>. It works alongside a WMS or 3PL, which still runs the work inside the warehouse. See the full list of <a href="what-it-watches.html">what it watches</a> on every shipment.</p>
       </div>
     </div>
   </section>
@@ -184,17 +74,14 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:6px}
       <div class="sec-head"><h2>What logee does for warehousing</h2></div>
       <div class="cards3">
         <div class="vcard">
-          <div class="vi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20a6 6 0 0 0 3-1 6 6 0 0 1 6 0 6 6 0 0 0 6 0 6 6 0 0 1 5 1"/><path d="M4 18l-2-6h20l-3 6"/><path d="M12 3v9M9 6h3"/></svg></div>
           <h3>Know what's stored, and for how long</h3>
           <p>Every SKU and shipment in storage, with dwell time on the clock.</p>
         </div>
         <div class="vcard">
-          <div class="vi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/></svg></div>
           <h3>Storage cost alerts</h3>
           <p>Free storage days, long-term storage and handling fees flagged before they add up.</p>
         </div>
         <div class="vcard">
-          <div class="vi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
           <h3>Ready to move</h3>
           <p>See what's cleared, what's waiting, and what's due to ship next, all in one view.</p>
         </div>
@@ -219,32 +106,31 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:6px}
     <div class="wrap">
       <div class="sec-head"><h2>What logee watches on everything in storage</h2><p>Every order, every day, so nothing turns into a surprise bill.</p></div>
       <div class="checks">
-        <div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Free storage days running out</div>
-        <div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Goods dwelling longer than usual</div>
-        <div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Storage or handling charges above quote</div>
-        <div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Documents needed before release</div>
-        <div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Inventory due to ship this week</div>
-        <div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Duty or GST payable before goods move</div>
+        <div class="ck">Free storage days running out</div>
+        <div class="ck">Goods dwelling longer than usual</div>
+        <div class="ck">Storage or handling charges above quote</div>
+        <div class="ck">Documents needed before release</div>
+        <div class="ck">Inventory due to ship this week</div>
+        <div class="ck">Duty or GST payable before goods move</div>
       </div>
     </div>
   </section>
+
+  <section class="sec"><div class="wrap"><div class="sec-head"><h2>What’s on a warehouse or 3PL invoice?</h2><p>Storage is only one part of the bill. Ask for each of these charges when you compare warehouses.</p></div><div class="ref scroll" tabindex="0" role="region" aria-label="Table: Charge / How it’s usually priced / What to check"><table><thead><tr><th scope="col">Charge</th><th scope="col">How it’s usually priced</th><th scope="col">What to check</th></tr></thead><tbody><tr><td>Receiving</td><td>Per container, pallet, carton or hour</td><td>Loose cartons cost more to unload than pallets</td></tr><tr><td>Storage</td><td>Per pallet, bin or cubic metre, by week or month</td><td>Whether part-months are charged in full</td></tr><tr><td>Pick and pack</td><td>Per order and per item</td><td>Packaging may be extra</td></tr><tr><td>Dispatch</td><td>Per pallet or shipment</td><td>Booking and paperwork fees</td></tr><tr><td>Long-term storage</td><td>A higher rate after a set time</td><td>When it starts, and for which products</td></tr><tr><td>Minimum monthly charge</td><td>A fixed amount</td><td>Whether quiet months still cost you</td></tr></tbody></table></div><div class="prose"><p><strong>When a container is received,</strong> compare the warehouse’s count with the packing list the same day. Record shortages and damage with photos. Claims have deadlines, and a late report is easier to reject.</p></div><div class="more"><a href="stock.html">Track incoming stock</a><a href="landed-cost.html">Landed cost calculator</a></div></div></section>
 
   <section class="sec tint">
     <div class="wrap">
       <div class="sec-head"><h2>Why importers choose logee over the alternatives</h2><p>Most teams run warehousing on one of three things. Here's how logee compares.</p></div>
       <div class="cards3">
         <div class="vcard">
-          <div class="vi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div>
           <h3>vs. spreadsheets &amp; email</h3>
           <p>A spreadsheet doesn't know when free time ends. logee tracks the storage clock on every pallet and tells you before it turns into a charge.</p>
         </div>
         <div class="vcard">
-          <div class="vi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M6 21V8l6-4 6 4v13M10 12h4M10 16h4"/></svg></div>
           <h3>vs. a full WMS</h3>
           <p>A full warehouse management system is built to run a warehouse, not to watch a handful of storage arrangements from the outside. logee gives an SMB importer the visibility without operating a warehouse system.</p>
         </div>
         <div class="vcard">
-          <div class="vi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
           <h3>vs. your 3PL's own portal</h3>
           <p>A 3PL portal shows you their side of it, on their schedule. logee ties storage to your own shipment record and costs, and tells you before a threshold is crossed.</p>
         </div>
@@ -256,12 +142,12 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:6px}
     <div class="wrap">
       <div class="sec-head"><h2>Warehousing questions, answered</h2></div>
       <div class="faq-list">
-        <details class="faq"><summary>What is an AI TMS for warehousing?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans">An AI transport management system (TMS) is software that organises and manages your shipments, including time spent in storage, and uses AI to watch deadlines and costs. logee tracks what's in storage, for how long, and what it's costing, across every warehouse or 3PL you use.</div></details>
-        <details class="faq"><summary>Does logee replace my 3PL or warehouse?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans">No. logee tracks the shipment, the receipt and the storage costs; your 3PL or warehouse still holds and moves the physical goods. logee complements that operation rather than replacing it.</div></details>
-        <details class="faq"><summary>How does logee track free time and long-term storage charges?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans">logee reads the storage agreement and warehouse receipt, counts free time from the date of receipt, and flags the shipment as it approaches a long-term storage threshold, before the charge appears on an invoice.</div></details>
-        <details class="faq"><summary>Can logee handle multiple warehouses or 3PLs?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans">Yes. logee tracks storage across every warehouse and 3PL you use, in one place, rather than requiring a separate check-in for each.</div></details>
-        <details class="faq"><summary>Does logee track inventory itself, or just the shipment and storage record?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans">logee tracks the shipment, the storage arrangement and its costs, it is a TMS, not a full warehouse management system, so it doesn't do SKU-level pick, pack or cycle-count operations inside the warehouse.</div></details>
-        <details class="faq"><summary>How is this different from my 3PL's own portal?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans">A 3PL portal shows you their storage records in their format, updated on their schedule. logee ties storage to your own shipment record and costs, across every 3PL you use, and alerts you before a threshold is crossed.</div></details>
+        <details class="faq"><summary>What is an AI TMS for warehousing?</summary><div class="ans">An AI transport management system (TMS) is software that organises and manages your shipments, including time spent in storage, and uses AI to watch deadlines and costs. logee tracks what's in storage, for how long, and what it's costing, across every warehouse or 3PL you use.</div></details>
+        <details class="faq"><summary>Does logee replace my 3PL or warehouse?</summary><div class="ans">No. logee tracks the shipment, the receipt and the storage costs; your 3PL or warehouse still holds and moves the physical goods. logee complements that operation rather than replacing it.</div></details>
+        <details class="faq"><summary>How does logee track free time and long-term storage charges?</summary><div class="ans">logee reads the storage agreement and warehouse receipt, counts free time from the date of receipt, and flags the shipment as it approaches a long-term storage threshold, before the charge appears on an invoice.</div></details>
+        <details class="faq"><summary>Can logee handle multiple warehouses or 3PLs?</summary><div class="ans">Yes. logee tracks storage across every warehouse and 3PL you use, in one place, rather than requiring a separate check-in for each.</div></details>
+        <details class="faq"><summary>Does logee track inventory itself, or just the shipment and storage record?</summary><div class="ans">Both. logee shows stock on hand and stock inbound for each SKU at each location, and flags low stock. It also tracks the storage arrangement and its costs. It isn’t a full warehouse management system, so it doesn’t run picking, packing or bin locations inside the warehouse.</div></details>
+        <details class="faq"><summary>How is this different from my 3PL's own portal?</summary><div class="ans">A 3PL portal shows you their storage records in their format, updated on their schedule. logee ties storage to your own shipment record and costs, across every 3PL you use, and alerts you before a threshold is crossed.</div></details>
       </div>
     </div>
   </section>
@@ -273,46 +159,36 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:6px}
         <a class="modet" href="ocean.html"><img src="img/ocean.jpg" alt="Ocean freight" loading="lazy"><span>Ocean freight</span></a>
         <a class="modet" href="air.html"><img src="img/air.jpg" alt="Air freight" loading="lazy"><span>Air freight</span></a>
         <a class="modet" href="road.html"><img src="img/road.jpg" alt="Road &amp; trucking" loading="lazy"><span>Road &amp; trucking</span></a>
-        <a class="modet cur" href="warehousing.html"><img src="img/warehouse.jpg" alt="Warehousing &amp; storage" loading="lazy"><span>Warehousing &amp; storage</span></a>
-        <a class="modet" href="ports.html"><img src="img/port.jpg" alt="Ports &amp; terminals" loading="lazy"><span>Ports &amp; terminals</span></a>
-        <a class="modet" href="customs.html"><img src="img/yard.jpg" alt="Container yards &amp; customs" loading="lazy"><span>Container yards &amp; customs</span></a>
+        <a class="modet cur" href="warehousing.html"><img src="img/home-racks.jpg" alt="Warehousing &amp; storage" loading="lazy"><span>Warehousing &amp; storage</span></a>
+        <a class="modet" href="ports.html"><img src="img/home-port.jpg" alt="Ports &amp; terminals" loading="lazy"><span>Ports &amp; terminals</span></a>
+        <a class="modet" href="customs.html"><img src="img/home-yard.jpg" alt="Container yards &amp; customs" loading="lazy"><span>Container yards &amp; customs</span></a>
       </div>
     </div>
   </section>
 
-  <section class="sec" style="padding-top:8px">
+  <section class="sec ctasec">
     <div class="wrap"><div class="ctaband">
       <h2>Stop paying for storage you forgot about</h2>
       <p>Connect your inbox and logee starts watching your stored goods in minutes. Start free, then upgrade as you grow.</p>
-      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-        <a href="https://app.logee.ai/" class="btn btn-primary btn-lg">Start free</a>
-        <a href="demo.html" class="btn btn-white btn-lg">Book a demo</a>
+      <div class="ctas">
+        <a href="demo.html" class="btn btn-primary btn-lg">Book a demo</a>
+        <a href="https://app.logee.ai/" class="btn btn-white btn-lg">Start free</a>
       </div>
     </div></div>
   </section>
 </main>
-
 <footer>
   <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <a href="index.html" class="brand"><span class="mark"><svg class="eyes" viewBox="0 0 48 26" fill="none" aria-hidden="true"><circle cx="30" cy="13" r="3.4" fill="#050038"/><circle cx="38.2" cy="13" r="3.4" fill="#050038"/></svg></span><span class="wm">logee</span></a>
-        <p>An AI agent that spots freight problems before they cost you, and hands you the fix.</p>
-      </div>
-      <div class="foot-col"><h5>Modes</h5><a href="ocean.html">Ocean freight</a><a href="air.html">Air freight</a><a href="road.html">Road &amp; trucking</a><a href="warehousing.html">Warehousing</a><a href="track-trace.html">Track &amp; trace</a></div>
-      <div class="foot-col"><h5>Company</h5><a href="about.html">About</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a><a href="security.html">Security</a></div>
-      <div class="foot-col"><h5>Get started</h5><a href="https://app.logee.ai/">Start free</a><a href="https://app.logee.ai/">Sign in</a><a href="demo.html">Book a demo</a></div>
+    <div class="fg">
+      <div><a class="brand" href="index.html" aria-label="logee home"><svg viewBox="0 0 48 26" aria-hidden="true"><circle cx="30" cy="13" r="3.4" fill="#050038"/><circle cx="38.2" cy="13" r="3.4" fill="#050038"/></svg>logee</a><p>Freight management software for importers and exporters.</p></div>
+      <div><h3>Product</h3><a href="how-it-works.html">How it works</a><a href="capabilities.html">Capabilities</a><a href="what-it-watches.html">What it watches</a><a href="stock.html">Stock</a><a href="pricing.html">Pricing</a><a href="guides.html">Guides</a></div>
+      <div><h3>Freight</h3><a href="ocean.html">Ocean</a><a href="air.html">Air</a><a href="road.html">Road</a><a href="ports.html">Ports</a><a href="customs.html">Customs</a><a href="warehousing.html">Warehousing</a><a href="track-trace.html">Track &amp; trace</a></div>
+      <div><h3>Company</h3><a href="forwarders.html">For forwarders</a><a href="about.html">About</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a><a href="demo.html">Book a demo</a><a href="https://app.logee.ai/">Start free</a></div>
     </div>
-    <div class="foot-bottom">
-      <small>© <span id="year">2026</span> logee.ai · Made for importers &amp; exporters</small>
-      <div class="fb-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="security.html">Security</a></div>
-    </div>
+    <div class="fb"><span>© 2026 logee.ai</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="security.html">Security</a></div>
   </div>
 </footer>
+<script src="site.js"></script>
 
-<script>
-(function(){var nav=document.getElementById('nav');if(nav){window.addEventListener('scroll',function(){nav.classList.toggle('scrolled',window.scrollY>8);},{passive:true});}var burger=document.querySelector('.hamburger'),links=document.querySelector('.nav-links');if(burger&&links){burger.addEventListener('click',function(){links.classList.toggle('open');});}var y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();})();
-var _toastEl,_toastT;function toast(msg){if(!_toastEl){_toastEl=document.createElement('div');_toastEl.className='toast';document.body.appendChild(_toastEl);}_toastEl.textContent=msg;_toastEl.classList.add('show');clearTimeout(_toastT);_toastT=setTimeout(function(){_toastEl.classList.remove('show');},3000);}
-</script>
 </body>
 </html>

@@ -3,161 +3,57 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pricing · logee.ai</title>
+<title>Pricing: Freight Management Software from $500/month | logee</title>
 <link rel="icon" href="logo/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="logo/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="logo/apple-touch-icon-180.png">
-<meta name="description" content="Simple pricing that grows with your freight. Start free, then Starter, TMS Light or Enterprise. Compare shipments, features and support across every plan.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
-<style>
-:root{--ink:#050038;--ink-soft:#54536e;--ink-faint:#8f8ea3;--yellow:#ffd02f;--yellow-deep:#f0bb00;--bg:#ffffff;--canvas:#f7f7f9;--line:#e9e9ee;--blue:#4262ff;--blue-deep:#2f4ad0;--blue-soft:#eef1ff;--green:#0ca678;--green-soft:#e6f6f0;--red:#e5484d;--red-soft:#fdecec;--amber:#e8930c;--amber-soft:#fdf3e1;--violet:#7b61ff;--violet-soft:#f0edff;--shadow:0 1px 2px rgba(5,0,56,.05),0 4px 14px rgba(5,0,56,.05);--shadow-lift:0 12px 40px rgba(5,0,56,.16);--shadow-card:0 1px 2px rgba(5,0,56,.04),0 10px 34px rgba(5,0,56,.08);--r-xl:20px;--r-lg:14px;--r-md:10px;--r-sm:8px;--maxw:1160px}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
-:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:6px}
-img,svg{display:block}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;border-radius:10px;padding:13px 22px;font-size:15px;transition:background .14s,border-color .14s,box-shadow .14s,transform .1s;white-space:nowrap}
-.btn:active{transform:scale(.98)}
-.btn-primary{background:linear-gradient(180deg,#4e69ff,#3d5af0);color:#fff}.btn-primary:hover{background:linear-gradient(180deg,#3d5af0,#2f4ad0);box-shadow:0 8px 22px rgba(66,98,255,.4)}
-.btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:#0d0a52}
-.btn-ghost{border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}.btn-ghost:hover{border-color:var(--ink-faint);background:var(--canvas)}
-.btn-white{background:#fff;color:var(--ink)}.btn-white:hover{background:#f0f0f3}
-.btn-lg{padding:16px 30px;font-size:16.5px;border-radius:12px}.btn-block{width:100%}
-header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
-header.nav.scrolled{border-bottom-color:var(--line);box-shadow:0 1px 0 rgba(5,0,56,.02)}
-.nav-inner{display:flex;align-items:center;gap:14px;height:68px}
-.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:25px;letter-spacing:-.6px}
-.brand .mark{width:48px;height:26px;border-radius:13px;background:var(--yellow);display:block;flex-shrink:0}
-.brand .mark svg{width:48px;height:26px;display:block}
-.brand .wm{font-family:Manrope,Inter,sans-serif;font-weight:800;letter-spacing:-.03em}
-.brand .mark .eyes circle{transform-box:fill-box;transform-origin:center;animation:logeeBlink 5s ease-in-out infinite}
-@keyframes logeeBlink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.1)}}
-@media (prefers-reduced-motion:reduce){.brand .mark .eyes circle{animation:none}}
-.brand small{font-weight:600;color:#8494f2;font-size:14px;margin-left:1px}
-.nav-links{display:flex;align-items:center;gap:6px;margin-left:22px}
-.nav-links a{padding:8px 12px;border-radius:8px;font-size:14.5px;font-weight:600;color:var(--ink-soft)}
-.nav-links a:hover,.nav-links a.on{color:var(--ink);background:var(--canvas)}
-.nav-right{margin-left:auto;display:flex;align-items:center;gap:10px}
-.nav-signin{font-weight:600;font-size:14.5px;color:var(--ink-soft);padding:9px 12px;border-radius:8px}
-.nav-signin:hover{color:var(--ink);background:var(--canvas)}
-.hamburger{display:none;width:42px;height:42px;border-radius:9px;border:1.5px solid var(--line);align-items:center;justify-content:center}
-.hamburger svg{width:20px;height:20px}
-.page-hero{padding:70px 0 30px;text-align:center;position:relative;background:radial-gradient(55% 55% at 92% 96%, rgba(66,98,255,.13), transparent 70%),radial-gradient(42% 45% at 4% 2%, rgba(255,208,47,.10), transparent 70%),radial-gradient(rgba(5,0,56,.05) 1px, transparent 1.6px) 0 0 / 22px 22px,#ffffff}
-.eyebrow{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
-h1{font-size:clamp(34px,5vw,50px);line-height:1.05;letter-spacing:-1.2px;font-weight:900}
-.page-hero .lead{font-size:19px;color:var(--ink-soft);margin:20px auto 0;max-width:56ch}
-h2{font-size:clamp(24px,3.2vw,34px);letter-spacing:-.7px;line-height:1.12;font-weight:900}
-.sec{padding:40px 0}.sec.tint{background:var(--canvas)}
-.sec-head{text-align:center;max-width:760px;margin:0 auto 36px}.sec-head p{font-size:18px;color:var(--ink-soft);margin-top:14px}
-/* tiers */
-.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:stretch}
-.tier{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 22px 24px;display:flex;flex-direction:column;position:relative;cursor:pointer;transition:border-color .15s,box-shadow .15s,transform .15s}
-.tier:hover{border-color:var(--ink);box-shadow:var(--shadow-lift);transform:translateY(-3px)}
-.tier.pop{border:2px solid var(--ink);box-shadow:var(--shadow-lift)}
-.tiers:hover .tier.pop:not(:hover){border:1px solid var(--line);box-shadow:none}
-.pop-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--yellow);color:var(--ink);font-weight:800;font-size:11.5px;padding:5px 14px;border-radius:999px;letter-spacing:.3px;white-space:nowrap}
-.tname{font-size:15px;font-weight:800;color:var(--ink-soft)}
-.tprice{display:flex;align-items:baseline;gap:5px;margin:10px 0 2px}
-.tprice .amt{font-size:38px;font-weight:900;letter-spacing:-1.6px}
-.tprice .per{font-size:14px;color:var(--ink-faint);font-weight:600}
-.tannual{font-size:12.5px;font-weight:700;color:var(--green);margin:-2px 0 8px}
-.tfor{font-size:13.5px;color:var(--ink-soft);min-height:40px;margin-bottom:14px}
-.tlimits{display:flex;flex-direction:column;gap:7px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:16px}
-.tlimit{font-size:14px}.tlimit b{font-weight:800}
-.tier ul{list-style:none;display:flex;flex-direction:column;gap:9px;margin-bottom:20px;flex:1}
-.tier li{position:relative;padding-left:24px;font-size:13.5px;color:var(--ink-soft);line-height:1.45}
-.tier li svg{position:absolute;left:0;top:2px;width:16px;height:16px;color:var(--green)}
-.tier li b{color:var(--ink);font-weight:700}
-.trust{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-top:26px;color:var(--ink-soft);font-size:13.5px;font-weight:600}
-.trust span{display:inline-flex;align-items:center;gap:7px}
-.trust svg{width:16px;height:16px;color:var(--green)}
-/* comparison table */
-.ptable-wrap{overflow-x:auto}
-.ptable{width:100%;border-collapse:collapse;font-size:14px;min-width:720px}
-.ptable th,.ptable td{padding:13px 16px;text-align:center;border-bottom:1px solid var(--line)}
-.ptable th:first-child,.ptable td:first-child{text-align:left;color:var(--ink-soft);font-weight:600;min-width:220px}
-.ptable thead th{font-size:15px;font-weight:800;border-bottom:2px solid var(--line)}
-.ptable thead th.hl{color:var(--ink)}
-.ptable thead th span{display:block;font-size:12px;font-weight:600;color:var(--ink-faint)}
-.ptable .yes{color:var(--green)}.ptable .yes svg{width:19px;height:19px;margin:0 auto}
-.ptable .no{color:var(--ink-faint)}
-.ptable .grp td{background:var(--canvas);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--ink-faint)}
-.ptable tbody tr:not(.grp):hover td{background:var(--canvas)}
-.ptable td.val b{font-weight:800}
-/* faq */
-.faq-list{max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
-.faq{background:var(--bg);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
-.faq[open]{border-color:#d7d7e0;box-shadow:var(--shadow)}
-.faq summary{list-style:none;cursor:pointer;padding:18px 20px;font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary .chev{width:20px;height:20px;flex-shrink:0;color:var(--ink-faint);transition:transform .2s}
-.faq[open] summary .chev{transform:rotate(180deg);color:var(--blue)}
-.faq .ans{padding:0 20px 20px;font-size:14.5px;color:var(--ink-soft);line-height:1.65}
-.ctaband{background:linear-gradient(135deg,#0b0759,#050038);color:#fff;border-radius:var(--r-xl);padding:48px 40px;text-align:center}
-.ctaband h2{font-size:clamp(24px,3vw,34px)}.ctaband p{font-size:17px;color:#cfcee0;margin:14px auto 26px;max-width:52ch}
-footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:6px}
-.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:30px;margin-bottom:36px}
-.foot-brand p{font-size:14px;color:var(--ink-soft);margin-top:14px;max-width:34ch}
-.foot-col h5{font-size:13px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--ink-faint);margin-bottom:14px}
-.foot-col a{display:block;font-size:14.5px;color:var(--ink-soft);padding:5px 0}.foot-col a:hover{color:var(--ink)}
-.foot-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:24px;flex-wrap:wrap}
-.foot-bottom small{color:var(--ink-faint);font-size:13px}
-.foot-bottom .fb-links{display:flex;gap:18px}.foot-bottom .fb-links a{font-size:13px;color:var(--ink-faint)}.foot-bottom .fb-links a:hover{color:var(--ink)}
-@media(max-width:960px){.tiers{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr;gap:26px}}
-@media(max-width:720px){.nav-links,.nav-signin{display:none}.hamburger{display:flex}.nav-links.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px 16px;box-shadow:var(--shadow)}.nav-links.open a{padding:12px 10px}.tiers{grid-template-columns:1fr}.ctaband{padding:38px 24px}}
-@media(max-width:460px){.foot-grid{grid-template-columns:1fr}}
-</style>
+<meta name="description" content="logee is free for 30 days, then $500 a month for 25 shipments or $1,000 for 60. Compare plans and the cost per shipment.">
 <link rel="canonical" href="https://logee.ai/pricing.html">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#ffd02f">
 <meta property="og:site_name" content="logee.ai">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://logee.ai/pricing.html">
-<meta property="og:title" content="Pricing · logee.ai">
-<meta property="og:description" content="Simple pricing that grows with your freight. Start free, then Starter, TMS Light or Enterprise. Compare shipments, features and support across every plan.">
+<meta property="og:title" content="Pricing: Freight Management Software from $500/month | logee">
+<meta property="og:description" content="logee is free for 30 days, then $500 a month for 25 shipments or $1,000 for 60. Compare plans and the cost per shipment.">
 <meta property="og:image" content="https://logee.ai/img/ship.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Pricing · logee.ai">
-<meta name="twitter:description" content="Simple pricing that grows with your freight. Start free, then Starter, TMS Light or Enterprise. Compare shipments, features and support across every plan.">
+<meta name="twitter:title" content="Pricing: Freight Management Software from $500/month | logee">
+<meta name="twitter:description" content="logee is free for 30 days, then $500 a month for 25 shipments or $1,000 for 60. Compare plans and the cost per shipment.">
 <meta name="twitter:image" content="https://logee.ai/img/ship.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"logee.ai","url":"https://logee.ai/","logo":"https://logee.ai/logo/app-icon-512.png","description":"AI transport management system (TMS) for SMB importers and exporters.","email":"admin@logee.ai"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"logee","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://logee.ai/pricing.html","description":"Pricing for logee, the AI transport management system (TMS) for importers and exporters.","offers":{"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":"0","highPrice":"1000","offerCount":"4","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Starter","price":"500","priceCurrency":"USD"},{"@type":"Offer","name":"TMS Light","price":"1000","priceCurrency":"USD"},{"@type":"Offer","name":"Enterprise","priceCurrency":"USD"}]}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What counts as a shipment?","acceptedAnswer":{"@type":"Answer","text":"A shipment is one order logee actively tracks and manages in a given month, from booking through to delivery, no matter how many containers, documents or emails it involves. Each shipment is counted once, in the month it is booked, so a shipment that takes six weeks to arrive is never billed twice."}},{"@type":"Question","name":"Is there a limit on how much I use the agent?","acceptedAnswer":{"@type":"Answer","text":"No. Every plan includes unlimited use of the agent: reading your shipping emails and documents, forecasting problems, checking invoices, drafting chasers and answering questions. You only pay for the shipments you book, so there is never a reason to hold back."}},{"@type":"Question","name":"Can I change plans at any time?","acceptedAnswer":{"@type":"Answer","text":"Yes. Upgrade or downgrade whenever you like, and the change takes effect immediately with billing prorated."}},{"@type":"Question","name":"Do I need a credit card to start?","acceptedAnswer":{"@type":"Answer","text":"No. The Free plan needs no card. Sign in with Google or Microsoft and logee starts building your shipments straight away."}},{"@type":"Question","name":"What happens if I reach my limit?","acceptedAnswer":{"@type":"Answer","text":"Nothing stops. Extra shipments are billed at $18 each on Starter and $15 on TMS Light, and we let you know as you get close so there are no surprises. If you regularly go over, the next plan up is usually cheaper. logee never stops tracking a shipment that is already underway."}},{"@type":"Question","name":"Do my forwarders or suppliers need a paid seat?","acceptedAnswer":{"@type":"Answer","text":"No. Forwarders, brokers and suppliers take part entirely by email, with no login and no seat. Team members are only the people inside your business who sign in to logee."}},{"@type":"Question","name":"Which currency are prices in?","acceptedAnswer":{"@type":"Answer","text":"Prices are in USD, billed monthly, or annually with two months free. For a different currency, get in touch and we'll sort it out."}}]}</script>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@800&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What counts as a shipment?", "acceptedAnswer": {"@type": "Answer", "text": "A shipment is one order logee actively tracks and manages in a given month, from booking through to delivery, no matter how many containers, documents or emails it involves. Each shipment is counted once, in the month it is booked, so a shipment that takes six weeks to arrive is never billed twice."}}, {"@type": "Question", "name": "Is there a limit on how much I use the agent?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every plan includes unlimited use of the agent: reading your shipping emails and documents, forecasting problems, checking invoices, drafting chasers and answering questions. You only pay for the shipments you book, so there is never a reason to hold back."}}, {"@type": "Question", "name": "Can I change plans at any time?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Upgrade or downgrade whenever you like, and the change takes effect immediately with billing prorated. Start on Free, and move up only when your volume calls for it."}}, {"@type": "Question", "name": "Do I need a credit card to start?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Free plan needs no card. Sign in with Google or Microsoft and logee starts building your shipments straight away."}}, {"@type": "Question", "name": "What happens if I reach my limit?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing stops. Extra shipments are billed at $18 each on Starter and $15 on TMS Light, and we let you know as you get close so there are no surprises. If you regularly go over, the next plan up is usually cheaper. logee never stops tracking a shipment that is already underway."}}, {"@type": "Question", "name": "Do my forwarders or suppliers need a paid seat?", "acceptedAnswer": {"@type": "Answer", "text": "No. Forwarders, brokers and suppliers take part entirely by email, with no login and no seat. Team members are only the people inside your business who sign in to logee."}}, {"@type": "Question", "name": "Which currency are prices in?", "acceptedAnswer": {"@type": "Answer", "text": "Prices are in USD, billed monthly, or annually with two months free. For a different currency, get in touch and we'll sort it out."}}, {"@type": "Question", "name": "Is my data secure?", "acceptedAnswer": {"@type": "Answer", "text": "Your data is yours. We use it only to run your shipments, never to share or sell, with encryption in transit and at rest and scoped access you can revoke anytime. See our Security page for details."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&family=Manrope:wght@800&display=swap">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "logee", "item": "https://logee.ai/"}, {"@type": "ListItem", "position": 2, "name": "Simple pricing that grows with your freight", "item": "https://logee.ai/pricing.html"}]}</script>
 </head>
 <body>
-
-<header class="nav" id="nav">
-  <div class="wrap nav-inner">
-    <a href="index.html" class="brand" aria-label="logee.ai home"><span class="mark"><svg class="eyes" viewBox="0 0 48 26" fill="none" aria-hidden="true"><circle cx="30" cy="13" r="3.4" fill="#050038"/><circle cx="38.2" cy="13" r="3.4" fill="#050038"/></svg></span><span class="wm">logee</span></a>
-    <nav class="nav-links">
-      <a href="how-it-works.html">How it works</a>
-      <a href="capabilities.html">Capabilities</a>
-      <a href="what-it-watches.html">What it watches</a>
-      <a href="pricing.html" class="on">Pricing</a>
-    </nav>
-    <div class="nav-right">
-      <a href="https://app.logee.ai/" class="nav-signin">Sign in</a>
-      <a href="https://app.logee.ai/" class="btn btn-primary">Start free</a>
-      <button class="hamburger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="logee home"><svg viewBox="0 0 48 26" aria-hidden="true"><circle cx="30" cy="13" r="3.4" fill="#050038"/><circle cx="38.2" cy="13" r="3.4" fill="#050038"/></svg>logee</a>
+    <nav class="links" aria-label="Main"><a href="how-it-works.html">How it works</a><a href="stock.html">Stock</a><a href="forwarders.html">For forwarders</a><a href="track-trace.html">Track &amp; trace</a><a href="guides.html">Guides</a><a href="pricing.html" aria-current="page">Pricing</a></nav>
+    <div class="acts">
+      <a href="https://app.logee.ai/">Sign in</a>
+      <a class="btn btn-y" href="demo.html">Book a demo</a>
+      <details class="menu"><summary>Menu</summary><nav aria-label="Mobile"><a href="how-it-works.html">How it works</a><a href="stock.html">Stock</a><a href="forwarders.html">For forwarders</a><a href="track-trace.html">Track &amp; trace</a><a href="guides.html">Guides</a><a href="pricing.html" aria-current="page">Pricing</a><a href="https://app.logee.ai/">Sign in</a></nav></details>
     </div>
   </div>
 </header>
-
-<main>
+<main id="main">
   <section class="page-hero">
     <div class="wrap">
-      <span class="eyebrow">Pricing</span>
-      <h1>Simple pricing that<br>grows with your freight</h1>
+      <h1>Simple pricing that grows with your freight</h1>
       <p class="lead">Start free and move up as you ship more. You pay for the shipments you book, never for how much you use the agent. Free covers tracking and your order threads; paid plans add the forecasts and cost checks that stop problems before they cost you.</p>
     </div>
   </section>
 
-  <section class="sec" style="padding-top:26px">
+  <section class="sec">
     <div class="wrap">
       <div class="tiers">
 
@@ -170,10 +66,10 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:6px}
                         <div class="tlimit"><b>1</b> user</div>
           </div>
           <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Connect Gmail or Microsoft 365</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Live 8-stage shipment tracking</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Documents filed automatically</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>One thread per order, forwarders join by email</li>
+            <li>Connect Gmail or Microsoft 365</li>
+            <li>Live 8-stage shipment tracking</li>
+            <li>Documents filed automatically</li>
+            <li>One thread per order, forwarders join by email</li>
           </ul>
           <a href="https://app.logee.ai/" class="btn btn-ghost btn-block tbtn">Start free</a>
         </div>
@@ -183,18 +79,18 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:6px}
           <div class="tname">Starter</div>
           <div class="tprice"><span class="amt">$500</span><span class="per">/ month</span></div>
           <div class="tannual">$417 / month billed annually</div>
-          <div class="tfor">For small forwarders and importers running steady volume.</div>
+          <div class="tfor">For small importers and exporters shipping steadily.</div>
           <div class="tlimits">
             <div class="tlimit"><b>25</b> shipments / month</div>
             <div class="tlimit">then <b>$18</b> per extra shipment</div>
             <div class="tlimit"><b>3</b> users</div>
           </div>
           <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><b>Everything in Free, plus</b></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Storage &amp; delay forecasts, with the fix</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Every invoice checked against its quote</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Quotes compared on likely total cost</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Month-end cost forecast &amp; savings report</li>
+            <li><b>Everything in Free, plus</b></li>
+            <li>Storage &amp; delay forecasts, with the fix</li>
+            <li>Every invoice checked against its quote</li>
+            <li>Quotes compared on likely total cost</li>
+            <li>Month-end cost forecast &amp; savings report</li>
           </ul>
           <a href="https://app.logee.ai/" class="btn btn-primary btn-block tbtn">Get started</a>
         </div>
@@ -210,11 +106,11 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:6px}
             <div class="tlimit"><b>10</b> users</div>
           </div>
           <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><b>Everything in Starter, plus</b></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Daily digest &amp; WhatsApp alerts</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Forwarder scorecard &amp; PDF/CSV reports</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Role-based team access</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Priority support</li>
+            <li><b>Everything in Starter, plus</b></li>
+            <li>Daily digest &amp; WhatsApp alerts</li>
+            <li>Forwarder scorecard &amp; PDF/CSV reports</li>
+            <li>Role-based team access</li>
+            <li>Priority support</li>
           </ul>
           <a href="https://app.logee.ai/" class="btn btn-ghost btn-block tbtn">Get started</a>
         </div>
@@ -228,25 +124,27 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:6px}
                         <div class="tlimit"><b>Unlimited</b> users</div>
           </div>
           <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><b>Everything in TMS Light, plus</b></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>ERP integration (Priority, SAP, Oracle)</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>SSO &amp; advanced security</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Dedicated success manager</li>
+            <li><b>Everything in TMS Light, plus</b></li>
+            <li>ERP integration (Priority, SAP, Oracle)</li>
+            <li>SSO &amp; advanced security</li>
+            <li>Dedicated success manager</li>
           </ul>
           <a href="mailto:admin@logee.ai?subject=logee%20Enterprise" class="btn btn-ink btn-block tbtn">Contact sales</a>
         </div>
 
       </div>
       <div class="trust">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Start free, no credit card</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Upgrade or cancel anytime</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Annual billing: 2 months free</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Forwarders join by email, free</span>
+        <span>Start free, no credit card</span>
+        <span>Upgrade or cancel anytime</span>
+        <span>Annual billing: 2 months free</span>
+        <span>Forwarders join by email, free</span>
       </div>
     </div>
   </section>
 
   <!-- Comparison -->
+  <section class="sec"><div class="wrap"><div class="sec-head"><h2>Which plan costs less for your volume?</h2><p>Compare the cost per shipment, including the extra-shipment charge if you go over your plan. Monthly prices, in USD.</p></div><div class="ref scroll" tabindex="0" role="region" aria-label="Table: Shipments a month / Starter / TMS Light / Lower cost"><table><thead><tr><th scope="col">Shipments a month</th><th scope="col">Starter</th><th scope="col">TMS Light</th><th scope="col">Lower cost</th></tr></thead><tbody><tr><td>10</td><td>$500 ($50.00 each)</td><td>$1,000 ($100.00 each)</td><td>Starter</td></tr><tr><td>25</td><td>$500 ($20.00 each)</td><td>$1,000 ($40.00 each)</td><td>Starter</td></tr><tr><td>40</td><td>$770 ($19.25 each)</td><td>$1,000 ($25.00 each)</td><td>Starter</td></tr><tr><td>52</td><td>$986 ($18.96 each)</td><td>$1,000 ($19.23 each)</td><td>Starter</td></tr><tr><td>60</td><td>$1,130 ($18.83 each)</td><td>$1,000 ($16.67 each)</td><td>TMS Light</td></tr><tr><td>80</td><td>$1,490 ($18.63 each)</td><td>$1,300 ($16.25 each)</td><td>TMS Light</td></tr></tbody></table></div><div class="prose"><p>On price alone, TMS Light costs less from 53 shipments a month. You may want it sooner for the extra users, WhatsApp alerts, forwarder scorecard or role-based access.</p></div><div class="more"><a href="tms-for-importers.html">What to look for in a TMS</a></div></div></section>
+
   <section class="sec tint">
     <div class="wrap">
       <div class="sec-head"><h2>Compare every plan</h2><p>Unlimited use of the agent on every plan. Paid plans add prevention; higher tiers add reach, alerts and control.</p></div>
@@ -305,51 +203,41 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:6px}
     <div class="wrap">
       <div class="sec-head"><h2>Pricing questions, answered</h2></div>
       <div class="faq-list">
-        <details class="faq"><summary>What counts as a shipment?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans">A shipment is one order logee actively tracks and manages in a given month, from booking through to delivery, no matter how many containers, documents or emails it involves. Each shipment is counted once, in the month it is booked, so a shipment that takes six weeks to arrive is never billed twice.</div></details>
-        <details class="faq"><summary>Is there a limit on how much I use the agent?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans">No. Every plan includes unlimited use of the agent: reading your shipping emails and documents, forecasting problems, checking invoices, drafting chasers and answering questions. You only pay for the shipments you book, so there is never a reason to hold back.</div></details>
-        <details class="faq"><summary>Can I change plans at any time?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans">Yes. Upgrade or downgrade whenever you like, and the change takes effect immediately with billing prorated. Start on Free, and move up only when your volume calls for it.</div></details>
-        <details class="faq"><summary>Do I need a credit card to start?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans">No. The Free plan needs no card. Sign in with Google or Microsoft and logee starts building your shipments straight away.</div></details>
-        <details class="faq"><summary>What happens if I reach my limit?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans">Nothing stops. Extra shipments are billed at $18 each on Starter and $15 on TMS Light, and we let you know as you get close so there are no surprises. If you regularly go over, the next plan up is usually cheaper. logee never stops tracking a shipment that is already underway.</div></details>
-        <details class="faq"><summary>Do my forwarders or suppliers need a paid seat?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans">No. Forwarders, brokers and suppliers take part entirely by email, with no login and no seat. Team members are only the people inside your business who sign in to logee.</div></details>
-        <details class="faq"><summary>Which currency are prices in?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans">Prices are in USD, billed monthly, or annually with two months free. For a different currency, get in touch and we'll sort it out.</div></details>
-        <details class="faq"><summary>Is my data secure?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="ans">Your data is yours. We use it only to run your shipments, never to share or sell, with encryption in transit and at rest and scoped access you can revoke anytime. See our <a href="security.html" style="color:var(--blue);font-weight:700">Security page</a> for details.</div></details>
+        <details class="faq"><summary>What counts as a shipment?</summary><div class="ans">A shipment is one order logee actively tracks and manages in a given month, from booking through to delivery, no matter how many containers, documents or emails it involves. Each shipment is counted once, in the month it is booked, so a shipment that takes six weeks to arrive is never billed twice.</div></details>
+        <details class="faq"><summary>Is there a limit on how much I use the agent?</summary><div class="ans">No. Every plan includes unlimited use of the agent: reading your shipping emails and documents, forecasting problems, checking invoices, drafting chasers and answering questions. You only pay for the shipments you book, so there is never a reason to hold back.</div></details>
+        <details class="faq"><summary>Can I change plans at any time?</summary><div class="ans">Yes. Upgrade or downgrade whenever you like, and the change takes effect immediately with billing prorated. Start on Free, and move up only when your volume calls for it.</div></details>
+        <details class="faq"><summary>Do I need a credit card to start?</summary><div class="ans">No. The Free plan needs no card. Sign in with Google or Microsoft and logee starts building your shipments straight away.</div></details>
+        <details class="faq"><summary>What happens if I reach my limit?</summary><div class="ans">Nothing stops. Extra shipments are billed at $18 each on Starter and $15 on TMS Light, and we let you know as you get close so there are no surprises. If you regularly go over, the next plan up is usually cheaper. logee never stops tracking a shipment that is already underway.</div></details>
+        <details class="faq"><summary>Do my forwarders or suppliers need a paid seat?</summary><div class="ans">No. Forwarders, brokers and suppliers take part entirely by email, with no login and no seat. Team members are only the people inside your business who sign in to logee.</div></details>
+        <details class="faq"><summary>Which currency are prices in?</summary><div class="ans">Prices are in USD, billed monthly, or annually with two months free. For a different currency, get in touch and we'll sort it out.</div></details>
+        <details class="faq"><summary>Is my data secure?</summary><div class="ans">Your data is yours. We use it only to run your shipments, never to share or sell, with encryption in transit and at rest and scoped access you can revoke anytime. See our <a href="security.html">Security page</a> for details.</div></details>
       </div>
     </div>
   </section>
 
-  <section class="sec">
+  <section class="sec ctasec">
     <div class="wrap"><div class="ctaband">
       <h2>Start free today</h2>
       <p>Connect your inbox and logee gets to work in minutes. Move up a plan only when your freight does.</p>
-      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-        <a href="https://app.logee.ai/" class="btn btn-primary btn-lg">Start free</a>
-        <a href="demo.html" class="btn btn-white btn-lg">Book a demo</a>
+      <div class="ctas">
+        <a href="demo.html" class="btn btn-primary btn-lg">Book a demo</a>
+        <a href="https://app.logee.ai/" class="btn btn-white btn-lg">Start free</a>
       </div>
     </div></div>
   </section>
 </main>
-
 <footer>
   <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <a href="index.html" class="brand"><span class="mark"><svg class="eyes" viewBox="0 0 48 26" fill="none" aria-hidden="true"><circle cx="30" cy="13" r="3.4" fill="#050038"/><circle cx="38.2" cy="13" r="3.4" fill="#050038"/></svg></span><span class="wm">logee</span></a>
-        <p>An AI agent that spots freight problems before they cost you, and hands you the fix.</p>
-      </div>
-      <div class="foot-col"><h5>Product</h5><a href="how-it-works.html">How it works</a><a href="capabilities.html">Capabilities</a><a href="what-it-watches.html">What it watches</a><a href="track-trace.html">Track &amp; trace</a><a href="pricing.html">Pricing</a></div>
-      <div class="foot-col"><h5>Company</h5><a href="about.html">About</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a><a href="security.html">Security</a></div>
-      <div class="foot-col"><h5>Get started</h5><a href="https://app.logee.ai/">Start free</a><a href="https://app.logee.ai/">Sign in</a><a href="demo.html">Book a demo</a></div>
+    <div class="fg">
+      <div><a class="brand" href="index.html" aria-label="logee home"><svg viewBox="0 0 48 26" aria-hidden="true"><circle cx="30" cy="13" r="3.4" fill="#050038"/><circle cx="38.2" cy="13" r="3.4" fill="#050038"/></svg>logee</a><p>Freight management software for importers and exporters.</p></div>
+      <div><h3>Product</h3><a href="how-it-works.html">How it works</a><a href="capabilities.html">Capabilities</a><a href="what-it-watches.html">What it watches</a><a href="stock.html">Stock</a><a href="pricing.html">Pricing</a><a href="guides.html">Guides</a></div>
+      <div><h3>Freight</h3><a href="ocean.html">Ocean</a><a href="air.html">Air</a><a href="road.html">Road</a><a href="ports.html">Ports</a><a href="customs.html">Customs</a><a href="warehousing.html">Warehousing</a><a href="track-trace.html">Track &amp; trace</a></div>
+      <div><h3>Company</h3><a href="forwarders.html">For forwarders</a><a href="about.html">About</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a><a href="demo.html">Book a demo</a><a href="https://app.logee.ai/">Start free</a></div>
     </div>
-    <div class="foot-bottom">
-      <small>© <span id="year">2026</span> logee.ai · Made for importers &amp; exporters</small>
-      <div class="fb-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="security.html">Security</a></div>
-    </div>
+    <div class="fb"><span>© 2026 logee.ai</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="security.html">Security</a></div>
   </div>
 </footer>
+<script src="site.js"></script>
 
-<script>
-(function(){var nav=document.getElementById('nav');if(nav){window.addEventListener('scroll',function(){nav.classList.toggle('scrolled',window.scrollY>8);},{passive:true});}var burger=document.querySelector('.hamburger'),links=document.querySelector('.nav-links');if(burger&&links){burger.addEventListener('click',function(){links.classList.toggle('open');});}var y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();})();
-document.querySelectorAll('.tier[data-href]').forEach(function(t){t.addEventListener('click',function(e){if(e.target.closest('a,button'))return;var h=t.getAttribute('data-href');if(h)location.href=h;});});
-</script>
 </body>
 </html>
