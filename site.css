@@ -371,3 +371,4 @@ main details[open] summary:after{content:"–"}
 .frow .panel :is(th,td){padding-left:9px;padding-right:9px}.frow .panel :is(th,td):first-child{padding-left:20px}.frow .panel :is(th,td):last-child{padding-right:18px}
 @media(max-width:1180px){.frow .panel :is(th,td):nth-child(3){display:none}}
 .offer{margin-top:16px;font-size:16.5px;color:#fff}
+.tool>p{color:var(--soft)}.dls{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}@media(max-width:600px){.dls .btn{width:100%;white-space:normal;text-align:center}}
