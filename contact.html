@@ -269,6 +269,7 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:6px}
       <div class="sec-head"><h2>Send us a message</h2><p>We usually reply within one business day.</p></div>
       <div class="form-card wide">
         <form id="contactForm" novalidate>
+          <input type="text" name="_honey" id="i-honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
           <div class="two">
             <div class="field" id="c-name"><label for="i-name">Name</label><input type="text" id="i-name" autocomplete="name" placeholder="Your name"><div class="err">Please enter your name.</div></div>
             <div class="field" id="c-email"><label for="i-cemail">Work email</label><input type="email" id="i-cemail" autocomplete="email" placeholder="you@company.com"><div class="err">Please enter a valid email.</div></div>
@@ -341,6 +342,7 @@ function toast(msg){
   _toastT = setTimeout(function(){ _toastEl.classList.remove('show'); }, 3000);
 }
 </script>
+<script src="form-send.js"></script>
 <script>
 function validEmail(v){return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);}
 document.getElementById('contactForm').addEventListener('submit',function(e){
@@ -351,14 +353,10 @@ document.getElementById('contactForm').addEventListener('submit',function(e){
   if(!validEmail(email.value.trim())){document.getElementById('c-email').classList.add('invalid');ok=false;} else {document.getElementById('c-email').classList.remove('invalid');}
   if(msg.value.trim().length<3){document.getElementById('c-msg').classList.add('invalid');ok=false;} else {document.getElementById('c-msg').classList.remove('invalid');}
   if(!ok) return;
-  /* TODO (backend): POST this to your contact endpoint / inbox / CRM. */
-  try{
-    var all=JSON.parse(localStorage.getItem('logee_contact')||'[]');
-    all.push({name:name.value.trim(),email:email.value.trim(),company:document.getElementById('i-comp').value.trim(),message:msg.value.trim(),ts:new Date().toISOString()});
-    localStorage.setItem('logee_contact',JSON.stringify(all));
-  }catch(err){}
-  this.style.display='none';
-  document.getElementById('contactSuccess').classList.add('show');
+  sendForm(this,document.getElementById('contactSuccess'),{
+    _subject:'Website message from '+name.value.trim(),_template:'table',_honey:document.getElementById('i-honey').value,
+    name:name.value.trim(),email:email.value.trim(),company:document.getElementById('i-comp').value.trim(),message:msg.value.trim()
+  });
 });
 </script>
 </body>
