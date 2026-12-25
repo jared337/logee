@@ -1,0 +1,109 @@
+# logee
+
+> logee is AI freight management software (a transport management system, or TMS) for small and mid-sized importers and exporters. It brings forwarder quotes, ocean, air and road shipments, documents, stock and freight invoices into one place, with an AI agent that watches every shipment and suggests what to do next.
+
+What logee does:
+
+- Sends one quote request to several freight forwarders and compares offers on likely total cost and transit time.
+- Gives each shipment one page for messages, documents, milestones and costs, shared by the customer's team, forwarders and suppliers.
+- Builds packing lists from the customer's SKUs, and shows stock on hand and inbound by location.
+- Checks every freight invoice against the approved quote.
+- Uses an AI agent to compare quotes, watch dates, documents and costs, recommend next steps and draft messages. Nothing is sent, booked or paid without the customer's approval.
+
+What logee doesn't do:
+
+- It isn't a freight forwarder or carrier. It doesn't sell freight or take commission on it.
+- It doesn't connect to or read customers' email inboxes.
+- It isn't a customs broker and doesn't file customs entries.
+
+Pricing in US dollars (the pricing page is always the current source):
+
+- Free: the first 10 shipments, with 5 users and no credit card.
+- Starter: $249 a month, or $208 a month billed annually. 10 shipments a month, 3 users.
+- Growth: $500 a month, or $417 a month billed annually. 25 shipments a month, 5 users. Adds forecasts, alerts and forwarder scorecards.
+- Enterprise: custom pricing, unlimited shipments and users.
+- Freight forwarders use logee free.
+
+Website: https://logee.ai/ | App: https://app.logee.ai/ | Contact: admin@logee.ai
+
+## Product
+
+- [How logee works](https://logee.ai/how-it-works.html): See how logee runs a shipment in seven steps: set up your products, request and compare quotes, track, act early, receive stock and check the invoice.
+- [All features](https://logee.ai/capabilities.html): See what logee does: forwarder quotes, shipment tracking, documents, cost control, alerts and team access for importers and exporters.
+- [Pricing](https://logee.ai/pricing.html): Your first 10 shipments are free. Then logee is $249 a month for 10 shipments or $500 for 25. Compare Starter, Growth and Enterprise.
+- [AI agent](https://logee.ai/ai-agent.html): An AI agent that compares freight quotes, watches every shipment and suggests the next step before problems cost you. You approve every message and booking.
+- [Quotes](https://logee.ai/quotes.html): Send one freight quote request to every forwarder you want to ask. Compare likely total cost, transit time and on-time record side by side.
+- [Shipments](https://logee.ai/shipments.html): Run every ocean, air and road shipment from one list. Status, stage, ETA, quoted and invoiced cost, with messages and documents on one page per shipment.
+- [Tracking](https://logee.ai/tracking.html): Follow every shipment’s milestones and ETA in one place. logee keeps each ETA change, counts free time and warns you while you can still act.
+- [Packing lists](https://logee.ai/packing-lists.html): Build a freight packing list from your SKUs. logee works out cartons, weight and volume, and creates a PDF that goes with your quote request.
+- [SKUs](https://logee.ai/skus.html): Keep carton sizes, weights, units per carton and HS codes on every SKU. Import from CSV or Excel, then add products to any quote request.
+- [Inventory](https://logee.ai/stock.html): See stock on hand, stock inbound and low-stock flags for every SKU at every site, next to the shipments bringing more in. Import from CSV or Excel.
+- [Locations](https://logee.ai/locations.html): Add your warehouses, 3PLs, stores and bonded sites. See what’s in stock and inbound at each one, and choose where every shipment is delivered.
+- [Documents](https://logee.ai/documents.html): Keep bills of lading, commercial invoices, packing lists and PODs with their shipment. logee flags what’s missing and details that don’t match.
+- [Costs and invoice checks](https://logee.ai/costs.html): Check every freight invoice against the quote you approved, line by line. See what changed, query it with the forwarder and forecast month-end freight spend.
+- [Reports](https://logee.ai/reports.html): See what you saved, which forwarders arrive on time and what they add to the quote. Export freight reports as PDF or CSV for finance.
+- [What logee watches](https://logee.ai/what-it-watches.html): logee checks deadlines, delays, documents, costs and customs on every shipment, and tells you while there’s still time to act.
+
+## Freight types
+
+- [Ocean freight](https://logee.ai/ocean.html): Track containers, free time and ocean freight costs in one place. See what each charge on an ocean freight quote covers.
+- [Air freight](https://logee.ai/air.html): Track air waybills, cut-offs and surcharges, and compare forwarder quotes. Includes a chargeable weight calculator for air freight.
+- [Road freight](https://logee.ai/road.html): Track pickups, deliveries, proof of delivery and extra charges on road freight. See when to choose FTL or LTL.
+- [Ports](https://logee.ai/ports.html): Track SI, VGM and gate cut-offs, free time and terminal holds. Port cut-offs explained in plain English.
+- [Customs](https://logee.ai/customs.html): Track customs clearance, holds and duty on every shipment. See which documents you need to import goods and who provides them.
+- [Warehousing](https://logee.ai/warehousing.html): Track what’s in storage, how long it’s been there and what it costs. See what each charge on a 3PL invoice covers.
+
+## Guides
+
+- [Knowledge base](https://logee.ai/guides.html): Plain-English freight guides for importers and exporters, with a landed cost calculator, a container number checker and a freight RFQ template.
+- [What is a TMS?](https://logee.ai/tms-for-importers.html): A TMS (transport management system) organises quotes, bookings, tracking, documents and freight costs. See what importers need, what it costs and when a spreadsheet is enough.
+- [Import management software](https://logee.ai/import-management-software.html): What import management software does, the five types you can buy, what it costs and how to choose. Includes a checklist for small and mid-size importers.
+- [Container tracking software](https://logee.ai/container-tracking-software.html): What container tracking software does, where its data comes from, and what importers should check before buying: ETAs, free time, documents and stock.
+- [Import software vs Excel](https://logee.ai/import-software-vs-excel.html): Download a free Excel shipment tracker for importers, with days late, free time and invoice checks built in. Plus: when a spreadsheet stops being enough.
+- [Compare freight quotes](https://logee.ai/compare-freight-quotes.html): The lowest freight quote isn’t always the cheapest shipment. Learn how to line up charges, spot what’s missing and compare the likely total cost.
+- [Demurrage vs detention](https://logee.ai/demurrage-vs-detention.html): Demurrage is charged while a full import container sits at the terminal past its free time. Detention is charged while you keep it outside. See a worked example and how to avoid both.
+- [Incoterms 2020](https://logee.ai/incoterms.html): All 11 Incoterms 2020 rules in one table: who books the freight, where risk passes and which suit container shipments. Includes FOB vs FCA and EXW vs DDP.
+- [FCL vs LCL](https://logee.ai/fcl-vs-lcl.html): FCL gives you a whole container and LCL shares one. Compare cost, speed and risk, and use a simple break-even formula to see which is cheaper for you.
+- [Inventory in transit](https://logee.ai/inventory-in-transit.html): What inventory in transit means, who owns it, how to calculate and record it, and how importers can see which products are on each shipment.
+- [Freight invoice audit](https://logee.ai/freight-invoice-audit.html): A step-by-step freight invoice audit for importers: match the invoice to the quote, spot common errors and query charges you didn’t agree to.
+- [Telex release](https://logee.ai/telex-release.html): What a telex release is, how it differs from an original bill of lading and a sea waybill, and how to stop paperwork from holding your container at the port.
+
+## Free tools and templates
+
+- [Landed cost calculator](https://logee.ai/landed-cost.html): Landed cost is what a product really costs once it reaches your warehouse. Use the formula, a worked example and a free calculator to find your cost per unit.
+- [Container number checker](https://logee.ai/container-number.html): Check whether a container number is valid with a free tool. Learn what the owner code, serial number and check digit mean, and how to track a container.
+- [Container tracker](https://logee.ai/track-trace.html): Find the right carrier for your container number or bill of lading, and go straight to its official tracking page.
+- [Freight RFQ template](https://logee.ai/freight-rfq-template.html): Copy a free freight RFQ template and see exactly what forwarders need to quote: route, Incoterm, cargo details, dates and the charges to ask for.
+- [Commercial invoice and packing list templates](https://logee.ai/commercial-invoice-packing-list-template.html): Download free Excel templates for a commercial invoice and packing list, with totals, weight and volume worked out. See what to include and what to check.
+
+## Industries
+
+- [All industries](https://logee.ai/industries.html): See how logee helps importers and exporters of food, fashion, furniture, electronics, machinery and building materials run their freight.
+- [Food and drink](https://logee.ai/food-and-drink-importers.html): For food and drink importers and exporters: keep certificates with each shipment, watch free time on reefers and see which products a delay will hold up.
+- [Fashion and footwear](https://logee.ai/fashion-importers.html): For fashion and footwear importers and exporters: compare air and sea, see which styles are on a late ship and keep launch dates on track.
+- [Furniture and homewares](https://logee.ai/furniture-importers.html): For furniture and homewares importers and exporters: work out freight per item, compare forwarder quotes and see which stock is on each container.
+- [Electronics and lighting](https://logee.ai/electronics-importers.html): For electronics and lighting importers and exporters: keep test reports with each shipment, declare batteries early and see the value of stock in transit.
+- [Machinery and parts](https://logee.ai/machinery-importers.html): For machinery and spare parts importers and exporters: compare quotes for heavy cargo, run urgent parts by air and keep every shipment in one place.
+- [Building materials](https://logee.ai/building-materials-importers.html): For building materials importers and exporters: plan around weight limits, keep site dates and check every freight invoice against its quote.
+
+## For freight forwarders
+
+- [logee for forwarders](https://logee.ai/forwarders.html): Get complete quote requests with the packing list attached. Answer in one thread per shipment. Free for forwarders.
+- [Become a partner](https://logee.ai/partners.html): Freight forwarders: apply to become a logee partner. Get complete quote requests from importers and exporters, answer in one place and keep the customer.
+
+## Company
+
+- [About logee](https://logee.ai/about.html): logee is an AI transport management system for small importers and exporters. We're making freight feel effortless for small teams.
+- [Contact](https://logee.ai/contact.html): Get in touch with the logee team. Questions, feedback, or a demo for your import and export freight.
+- [Book a demo](https://logee.ai/demo.html): See logee on your own shipments. Book a short demo covering forwarder quotes, tracking, stock and freight invoice checks.
+- [Security](https://logee.ai/security.html): How logee protects your data: encryption, least-privilege access, and data you own and can disconnect anytime.
+- [Privacy policy](https://logee.ai/privacy.html): How logee collects, uses, stores and shares your information, including Google user data and AI processing.
+- [Terms of service](https://logee.ai/terms.html): The terms that apply when you use logee, the freight management software for importers and exporters.
+
+## Optional
+
+- [Blog](https://logee.ai/blog.html): Practical advice and news for importers, exporters and freight forwarders, from the team building logee.
+- [Chinese New Year 2027 shipping checklist](https://logee.ai/chinese-new-year-2027-shipping.html): Chinese New Year falls on 6 February 2027. See when factories slow down, when to book freight, and what to do if your goods won’t be ready in time.
+- [One page per shipment](https://logee.ai/one-page-per-shipment.html): Why shipments get lost in inboxes, and what changes when your team, forwarders and suppliers work on one page for each shipment.
+- [Why comparing freight is hard](https://logee.ai/comparing-freight-like-flights.html): Booking a flight takes minutes. Comparing freight quotes can take days. Here’s why, and how logee makes it simpler.
+- [Careers](https://logee.ai/careers.html): Help build the AI transport management system for small importers and exporters. Join logee.
