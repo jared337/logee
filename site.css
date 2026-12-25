@@ -468,3 +468,5 @@ a.vcard{display:block;text-decoration:none}a.vcard:hover h3{text-decoration:unde
 @media(max-width:600px){.fg{grid-template-columns:1fr 1fr}}
 .ctaband h2+p{margin-top:6px}.ctaband p{max-width:60ch}
 @media(min-width:1081px){.fg{grid-template-columns:1.45fr 1.05fr .7fr 1.5fr 1.25fr 1fr;column-gap:22px}}
+@media(min-width:1081px){.fg{grid-template-columns:1.7fr 1.1fr 1fr 1.3fr 1fr;column-gap:32px}}
+@media(min-width:601px) and (max-width:1080px){.fg{grid-template-columns:repeat(4,auto)}}
