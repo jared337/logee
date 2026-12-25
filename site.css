@@ -480,3 +480,18 @@ a.vcard{display:block;text-decoration:none}a.vcard:hover h3{text-decoration:unde
 @media(max-width:900px){.rd{grid-template-columns:minmax(0,1fr);padding:32px 0}}
 @media(max-width:600px){.rdx .panel :is(th,td){padding:11px 9px;white-space:normal;font-size:15px}.rdx .panel td.r,.rdx .panel td:first-child{min-width:0}}
 .rdx .panel.ref{margin:20px 0}.rdx .panel.ref table{min-width:0}
+/* pricing page top */
+.phero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:center;padding:56px 0}
+.phero h1{font-size:clamp(40px,4.6vw,60px)}.phero .ov{background:linear-gradient(90deg,rgba(11,26,56,.95) 0%,rgba(11,26,56,.86) 55%,rgba(11,26,56,.55) 100%)}
+.phero+.sec{padding-top:56px}
+.pinc{background:#fff;color:var(--ink);border-top:6px solid var(--yellow);border-radius:6px;padding:26px 28px}
+.pinc h2{font-size:26px;margin-bottom:12px}.pinc ul{list-style:none;margin:0;padding:0}
+.pinc li{position:relative;padding:9px 0 9px 32px;border-top:1px solid var(--line);font-size:17px}.pinc li:first-child{border-top:0}
+.pinc li::before{content:"";position:absolute;left:4px;top:15px;width:14px;height:7px;border-left:3px solid var(--navy);border-bottom:3px solid var(--navy);transform:rotate(-45deg)}
+@media(max-width:900px){.phero .wrap{grid-template-columns:minmax(0,1fr);gap:28px;padding:44px 0}.phero+.sec{padding-top:40px}}
+@media(max-width:600px){.phero .pinc{display:none}}
+/* shorter page tops, and the demo form row */
+.ptop .wrap{padding:60px 0}.ptop h1{max-width:20ch;font-size:clamp(40px,4.8vw,62px)}
+.formrow{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:start}.formrow .form-card{max-width:none;margin:0}
+.pinc.plain{background:var(--dock)}.pinc p{margin-top:14px;color:var(--soft);font-size:17px}
+@media(max-width:900px){.formrow{grid-template-columns:minmax(0,1fr);gap:28px}.ptop .wrap{padding:44px 0}}
