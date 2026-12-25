@@ -444,3 +444,9 @@ a.vcard{display:block;text-decoration:none}a.vcard:hover h3{text-decoration:unde
 @media(max-width:980px){.applyrow{grid-template-columns:minmax(0,1fr);gap:18px}.applyrow>div:first-child{display:contents}.applyrow .form-card{order:1}.applyrow .joinsteps{order:2;margin-top:18px}}
 .cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:32px 36px;margin-top:56px}#agent .thread p{color:var(--soft)}#agent .thread p strong{color:var(--ink,var(--navy))}
 @media(max-width:980px){.cards4{grid-template-columns:1fr 1fr}}@media(max-width:600px){.cards4{grid-template-columns:minmax(0,1fr);margin-top:36px}}
+.plat-ai{background:var(--dock);border-radius:6px;padding:0 14px 8px;box-shadow:inset 0 4px var(--yellow)}.plat-ai p{padding-top:14px}.links .plat-ai a:hover,.links .plat-ai a[aria-current]{background:#fff}
+.plat-ai{align-self:start;padding-bottom:14px}
+.pair table{min-width:0}.pair td{white-space:normal}.stepsub{margin:52px 0 20px;max-width:760px}.stepsub h3{font:700 28px/1.15 var(--head);margin-bottom:8px}.stepsub p{color:var(--soft)}.stepsub+.stages{margin-top:0}
+.setup3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 36px;margin-top:36px}.setup3>div{border-left:4px solid var(--yellow);padding-left:16px}.setup3 h3{font:700 25px/1.15 var(--head);margin-bottom:6px}.setup3 p{color:var(--soft);font-size:16.5px}
+.pair{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;margin-top:44px;align-items:start}
+@media(max-width:900px){.setup3,.pair{grid-template-columns:minmax(0,1fr)}}
