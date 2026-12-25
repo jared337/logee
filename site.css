@@ -470,3 +470,13 @@ a.vcard{display:block;text-decoration:none}a.vcard:hover h3{text-decoration:unde
 @media(min-width:1081px){.fg{grid-template-columns:1.45fr 1.05fr .7fr 1.5fr 1.25fr 1fr;column-gap:22px}}
 @media(min-width:1081px){.fg{grid-template-columns:1.7fr 1.1fr 1fr 1.3fr 1fr;column-gap:32px}}
 @media(min-width:601px) and (max-width:1080px){.fg{grid-template-columns:repeat(4,auto)}}
+/* long-form rows on the platform pages */
+.rd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:14px 56px;padding:40px 0;border-top:1px solid var(--line)}
+.rd:first-child{padding-top:0;border-top:0}.rd:last-child{padding-bottom:0}
+.rd h2{font-size:30px;line-height:1.15;scroll-margin-top:100px}
+.rdx{max-width:760px}.rdx>*+*{margin-top:16px}.rdx p,.rdx li{color:var(--soft)}.rdx strong,.rdx .panel p,.rdx .panel td{color:var(--ink)}
+.rdx ul,.rdx ol{padding-left:22px}.rdx ul{list-style:disc}.rdx ol{list-style:decimal}.rdx li{margin-bottom:8px;padding-left:4px}.rdx li::marker{color:var(--navy);font-weight:600}
+.rdx .panel td{white-space:normal;vertical-align:top}.rdx .panel table{width:100%}.rdx .panel td.r,.rdx .panel td:first-child{min-width:104px}
+@media(max-width:900px){.rd{grid-template-columns:minmax(0,1fr);padding:32px 0}}
+@media(max-width:600px){.rdx .panel :is(th,td){padding:11px 9px;white-space:normal;font-size:15px}.rdx .panel td.r,.rdx .panel td:first-child{min-width:0}}
+.rdx .panel.ref{margin:20px 0}.rdx .panel.ref table{min-width:0}
